@@ -1,0 +1,16 @@
+Request,Client,Document,Destination,Service,Status,Next step,Next step due,Who,Received,Price,Paid,Tracking number
+REQ-001,Nora Demo,Birth certificate,Italy,Apostille,1 New inquiry,Send quote,2026-12-21,Assistant,2026-12-19,,No,
+REQ-002,Luc Exemple,Diploma,France,Apostille,1 New inquiry,Send quote,2026-12-19,Assistant,2026-12-18,,No,
+REQ-003,Aylin Sample,Power of attorney,Azerbaijan,Apostille,2 Quote sent,Follow up on quote,2026-12-22,Assistant,2026-12-16,180,No,
+REQ-004,Marco Testa,Marriage certificate,Italy,Apostille,2 Quote sent,Follow up on quote,2026-12-16,Assistant,2026-12-11,160,No,
+REQ-005,Demo Export Ltd,Certificate of origin,UAE,Legalization,3 Waiting for payment,Send payment reminder,2026-12-21,Assistant,2026-12-14,420,No,
+REQ-006,Sofia Muster,Police certificate,Germany,Apostille,3 Waiting for payment,Send payment reminder,2026-12-23,Assistant,2026-12-15,170,No,
+REQ-007,Fictional School Inc,Transcript,Spain,Apostille,4 Waiting for documents,Ask client for originals,2026-12-18,Assistant,2026-12-10,240,Yes,
+REQ-008,Omar Placeholder,Degree certificate,UAE,Legalization,4 Waiting for documents,Ask client for originals,2026-12-22,Assistant,2026-12-13,390,Yes,
+REQ-009,Demo Export Ltd,Commercial invoice,Egypt,Legalization,5 In progress,Check status with the authority,2026-12-22,Owner,2026-12-07,450,Yes,
+REQ-010,Nora Demo,Marriage certificate,Italy,Apostille,5 In progress,Check status with the authority,2026-12-17,Owner,2026-12-08,160,Yes,
+REQ-011,Aylin Sample,Diploma,Azerbaijan,Apostille,5 In progress,Check status with the authority,2026-12-24,Owner,2026-12-12,180,Yes,
+REQ-012,Luc Exemple,Birth certificate,France,Apostille,6 Shipped,Confirm delivery with client,2026-12-21,Assistant,2026-12-03,160,Yes,DEMO-TRK-0001
+REQ-013,Omar Placeholder,Power of attorney,UAE,Legalization,6 Shipped,Confirm delivery with client,2026-12-19,Assistant,2026-12-01,410,Yes,DEMO-TRK-0002
+REQ-014,Sofia Muster,Birth certificate,Germany,Apostille,7 Delivered,,,,2026-11-20,170,Yes,DEMO-TRK-0003
+REQ-015,Marco Testa,Diploma,Italy,Apostille,7 Delivered,,,,2026-11-24,160,Yes,DEMO-TRK-0004
